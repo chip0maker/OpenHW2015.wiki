@@ -19,7 +19,7 @@
 3）提出了一种高性能低开销的路由器和流量控制器结构
 
  
-系统硬件架构.JPG!(http://data.eefocus.com/tmp/2e1a672b82570b31ab1032ab41b59319/openhard/project/2015-04-02/1427963578_7f4ff84b.jpg)
+![系统硬件架构](http://data.eefocus.com/tmp/2e1a672b82570b31ab1032ab41b59319/openhard/project/2015-04-02/1427963578_7f4ff84b.jpg)
 系统框图：系统硬件架构.JPG
 系统软件组织结构.JPG
 系统框图：系统软件组织结构.JPG
